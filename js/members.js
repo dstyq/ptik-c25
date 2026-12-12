@@ -3,11 +3,11 @@ const members = [
   { name: "Abdurrahman Al Ghifari", ig: "alghip_", photo: "default.jpg" },
   { name: "Adel Janitra Basitul Latif", ig: "godelbedel", photo: "default.jpg" },
   { name: "Adzkiya Vidy Syawallanaa", ig: "adzkiya.vidyy", photo: "4.jpg" },
-  { name: "Alvin Musalim Wildan", ig: "alvino.4dijaya", photo: "23.jpg" },
+  { name: "Alvin Musalim Wildan", ig: "alvino.4dijaya", photo: "5.jpg" },
 
   { name: "Dimas Rifqi Putra Jaelany", ig: "dimmjael", photo: "19.jpg" },
   { name: "Fadhiyah Syafiqah Ramadhani", ig: "ffiiqa_", photo: "7.jpg" },
-  { name: "Farhan Alhusein", ig: "itsfhanz_", photo: "8.jpg" },
+  { name: "Farhan Alhusein", ig: "farhaanl_", photo: "8.jpg" },
   { name: "Farrel Naufal Priyonggo", ig: "farrelnp_", photo: "default.jpg" },
   { name: "Hadisty Qurratu'Ain", ig: "hadistyyy", photo: "10.jpg" },
 
