@@ -68,28 +68,33 @@ const galleryData = {
 
   smt3: {
     all: [
-      "gallery/smt2/1.jpg",
-      "gallery/smt2/2.jpg",
-      "gallery/smt2/3.jpg",
-      "gallery/smt2/4.jpg"
+      "gallery/smt3/1.jpg",
+      "gallery/smt3/2.jpg",
+      "gallery/smt3/3.jpg",
+      "gallery/smt3/4.jpg",
+      "gallery/smt3/5.jpg",
+      "gallery/smt3/6.jpg",
+      "gallery/smt3/7.jpg",
+      "gallery/smt3/8.jpg",
+      "gallery/smt3/9.jpg"
     ],
     cewe: [
-      "gallery/smt2/01.jpg",
-      "gallery/smt2/02.jpg",
-      "gallery/smt2/03.jpg",
-      "gallery/smt2/04.jpg",
-      "gallery/smt2/05.jpg",
-      "gallery/smt2/06.jpg",
-      "gallery/smt2/07.jpg",
-      "gallery/smt2/08.jpg",
-      "gallery/smt2/09.jpg",
-      "gallery/smt2/010.jpg"
+      "gallery/smt3/01.jpg",
+      "gallery/smt3/02.jpg",
+      "gallery/smt3/03.jpg",
+      "gallery/smt3/04.jpg",
+      "gallery/smt3/05.jpg",
+      "gallery/smt3/06.jpg",
+      "gallery/smt3/07.jpg",
+      "gallery/smt3/08.jpg",
+      "gallery/smt3/09.jpg",
+      "gallery/smt3/010.jpg"
     ],
     cowo: [
-      "gallery/smt2/001.jpg",
-      "gallery/smt2/002.jpg",
-      "gallery/smt2/003.jpg",
-      "gallery/smt2/004.jpg"
+      "gallery/smt3/001.jpg",
+      "gallery/smt3/002.jpg",
+      "gallery/smt3/003.jpg",
+      "gallery/smt3/004.jpg"
     ]
   }
 };
