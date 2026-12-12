@@ -38,7 +38,10 @@ const galleryData = {
       "gallery/smt2/5.jpg",
       "gallery/smt2/6.jpg",
       "gallery/smt2/7.jpg",
-      "gallery/smt2/8.jpg"
+      "gallery/smt2/8.jpg",
+      "gallery/smt2/9.jpg",
+      "gallery/smt2/10.jpg"
+
     ],
     cewe: [
       "gallery/smt2/01.jpg",
@@ -56,7 +59,13 @@ const galleryData = {
       "gallery/smt2/013.jpg",
       "gallery/smt2/014.jpg",
       "gallery/smt2/015.jpg",
-      "gallery/smt2/016.jpg"
+      "gallery/smt2/016.jpg",
+      "gallery/smt2/017.jpg",
+      "gallery/smt2/018.jpg",
+      "gallery/smt2/019.jpg",
+      "gallery/smt2/020.jpg",
+      "gallery/smt2/021.jpg",
+      "gallery/smt2/022.jpg"
     ],
     cowo: [
       "gallery/smt2/001.jpg",
