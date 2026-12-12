@@ -1,7 +1,7 @@
 const galleryGrid = document.getElementById("galleryGrid");
 
 const galleryData = {
-  "smt1": {
+  smt1: {
     all: [
       "gallery/smt1/1.jpg",
       "gallery/smt1/2.jpg",
@@ -19,7 +19,6 @@ const galleryData = {
       "gallery/smt1/03.jpg",
       "gallery/smt1/04.jpg",
       "gallery/smt1/05.jpg"
-
     ],
     cowo: [
       "gallery/smt1/001.jpg",
@@ -27,11 +26,10 @@ const galleryData = {
       "gallery/smt1/003.jpg",
       "gallery/smt1/004.jpg",
       "gallery/smt1/005.jpg"
-
     ]
   },
 
-  "smt2": {
+  smt2: {
     all: [
       "gallery/smt2/1.jpg",
       "gallery/smt2/2.jpg",
@@ -41,7 +39,6 @@ const galleryData = {
       "gallery/smt2/6.jpg",
       "gallery/smt2/7.jpg",
       "gallery/smt2/8.jpg"
-
     ],
     cewe: [
       "gallery/smt2/01.jpg",
@@ -59,15 +56,40 @@ const galleryData = {
       "gallery/smt2/013.jpg",
       "gallery/smt2/014.jpg",
       "gallery/smt2/015.jpg",
-      "gallery/smt2/016.jpg",
-
+      "gallery/smt2/016.jpg"
     ],
     cowo: [
       "gallery/smt2/001.jpg",
       "gallery/smt2/002.jpg",
       "gallery/smt2/003.jpg",
       "gallery/smt2/004.jpg"
+    ]
+  },
 
+  smt3: {
+    all: [
+      "gallery/smt2/1.jpg",
+      "gallery/smt2/2.jpg",
+      "gallery/smt2/3.jpg",
+      "gallery/smt2/4.jpg"
+    ],
+    cewe: [
+      "gallery/smt2/01.jpg",
+      "gallery/smt2/02.jpg",
+      "gallery/smt2/03.jpg",
+      "gallery/smt2/04.jpg",
+      "gallery/smt2/05.jpg",
+      "gallery/smt2/06.jpg",
+      "gallery/smt2/07.jpg",
+      "gallery/smt2/08.jpg",
+      "gallery/smt2/09.jpg",
+      "gallery/smt2/010.jpg"
+    ],
+    cowo: [
+      "gallery/smt2/001.jpg",
+      "gallery/smt2/002.jpg",
+      "gallery/smt2/003.jpg",
+      "gallery/smt2/004.jpg"
     ]
   }
 };
@@ -77,11 +99,12 @@ let currentFilter = "all";
 
 // RENDER
 function renderGallery() {
+  if (!galleryGrid) return;
   galleryGrid.innerHTML = "";
 
-  const photos = galleryData[currentYear][currentFilter];
+  const photos = galleryData[currentYear]?.[currentFilter] || [];
 
-  photos.forEach(src => {
+  photos.forEach((src) => {
     const img = document.createElement("img");
     img.src = src;
     img.alt = "Gallery";
@@ -96,13 +119,16 @@ function showGallery(year, event) {
 
   document
     .querySelectorAll(".gallery-buttons button")
-    .forEach(btn => btn.classList.remove("active"));
+    .forEach((btn) => btn.classList.remove("active"));
 
-  if (event) event.target.classList.add("active");
+  if (event && event.target) {
+    event.target.classList.add("active");
+  }
 
   if (!galleryData[year]) {
-    galleryGrid.innerHTML =
-      "<p style='color:#94a3b8'>Coming Soon ✨</p>";
+    if (galleryGrid) {
+      galleryGrid.innerHTML = "<p style='color:#94a3b8'>Coming Soon ✨</p>";
+    }
     return;
   }
 
@@ -127,9 +153,11 @@ function showAllGallery() {
 function setActiveFilter(btn) {
   document
     .querySelectorAll(".gallery-filter button")
-    .forEach(b => b.classList.remove("active"));
+    .forEach((b) => b.classList.remove("active"));
 
-  btn.classList.add("active");
+  if (btn) {
+    btn.classList.add("active");
+  }
 }
 
 // DEFAULT
